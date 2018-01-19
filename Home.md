@@ -1,4 +1,3 @@
-Welcome to the RocketX wiki!
+**# Welcome to the RocketX wiki!**
 
-`RocketX UI`
 
